@@ -1,0 +1,1 @@
+Native Android application to help students manage and track their student loans efficiently. Includes data storage using Room Database to securely manage user login credentials and loan related data. Ensures secure account management with proper input validation and session handling.
